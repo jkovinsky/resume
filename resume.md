@@ -24,8 +24,7 @@ hand -->
 
 - Partnered with a fintech customer to design and deploy an API integration, transforming platform data into webhook events and enabling real-time communication with a third-party partner bank.
 - Support a portfolio of 5-7 customer accounts totaling $1.5M+ ARR, debugging, diagnosing, and A/B testing production solutions with both technical and non-technical stakeholders.
-- Write ad-hoc SQL queries with Snowflake to pull and analyze sensitive customer data, develop custom datasets to validate and back-test product recommendations (e.g. LLM prompt iterations), and create Datadog alerts to monitor solution performance.
-- Collaborate across engineering and product teams, relaying client use cases and advocating for new features and product improvements.
+- Write ad-hoc SQL queries with Snowflake to pull and analyze sensitive customer data, develop custom datasets to back-test and validate product recommendations (e.g. LLM prompt iterations), and create Datadog alerts to monitor solution performance.
 
 ### <span>Senior Assistant Desktop Analyst, UCLA Information Technology Services</span> <span>March 2021 -- June 2024</span>
 
@@ -49,9 +48,9 @@ hand -->
 
 ### <span>Menunomics</span> <span>October 2024 -- Present</span>
 
-Collaborated with two others to build a restraunt menu web-crawler, primarily focused on:
+Collaborated with a small team to build a restaurant menu web crawler, with a primary focus on:
 
-- Deploying an LLM agent to parse price-item pairings from menus into structured JSON, and comparing performance across models including Gemini, ChatGPT, and Mistral.
+- Deploying an LLM agent to parse price–item pairings from menus into structured JSON, and benchmarking performance across multiple model families (e.g., Gemini, ChatGPT, Mistral).
 - Maintaining a machine learning pipeline, using logistic regression to classify raw HTML, achieving 92% accuracy with 0% false positive rate.
 - Designing a relational database with MySQL and automating ETL processes with cron jobs for menu data to support downstream applications.
 - Developing an original React-Flask prototype with user sign-up/login functionality, enabling food and beverage lookups.
@@ -60,12 +59,13 @@ Collaborated with two others to build a restraunt menu web-crawler, primarily fo
 
 ### <span>University of California, Los Angeles (UCLA)</span> <span>Class of 2024</span>
 
+- B.S. Cognitive Science & Computing, Minor in Data Science Engineering
 - GPA 3.86
 - Coursework: ECE M146 - Introduction to Machine Learning, PSYCH 186A - Laboratory: Theory and Simulation, PIC 10C - Advanced Programming (C++)
 - Activities: UCLA Ice Hockey (Goaltender & Director of Operations), Sigma Nu (Philanthropy Chair), The Stack - Daily Bruin (Data Journalist)
 
 ## Skills
 
-- Web development: HTML, CSS, JavaScript, MySQL
+- Web Development: HTML, CSS, JavaScript, MySQL, Git
 - Machine Learning & Data Science: scikit-learn, PyTorch, NLTK, NumPy, pandas, matplotlib
-- Prompt Engineering: Gemini, Claude Code, ChatGPT
+- AI Tools: Claude Code, Codex
